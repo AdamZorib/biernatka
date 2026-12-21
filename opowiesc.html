@@ -375,7 +375,7 @@ body.lektor-on{padding-bottom:84px}
 <script>
 (function(){
 /* Lektor: nagrania rozdziałów w katalogu audio/. Dopisz identyfikator sekcji i plik, gdy przybędzie nagranie. */
-var PLIKI=[["prolog", "00-prolog.m4a"], ["r1", "01-r1.m4a"], ["r2", "02-r2.m4a"], ["r3", "03-r3.m4a"], ["r4", "04-r4.m4a"], ["r5", "05-r5.m4a"], ["r6", "06-r6.m4a"], ["r7", "07-r7.m4a"], ["r8", "08-r8.m4a"], ["r9", "09-r9.m4a"], ["r10", "10-r10.m4a"], ["r11", "11-r11.m4a"], ["r12", "12-r12.m4a"], ["czerwony-dom", "13-czerwony-dom.m4a"]];
+var PLIKI=[["prolog", "00-prolog.m4a"], ["r1", "01-r1.m4a"], ["r2", "02-r2.m4a"], ["r3", "03-r3.m4a"], ["r4", "04-r4.m4a"], ["r5", "05-r5.m4a"], ["r6", "06-r6.m4a"], ["r7", "07-r7.m4a"], ["r8", "08-r8.m4a"], ["r9", "09-r9.m4a"], ["r10", "10-r10.m4a"], ["r11", "11-r11.m4a"], ["r12", "12-r12.m4a"], ["czerwony-dom", "13-czerwony-dom.m4a"], ["cztery-dzialki", "14-cztery-dzialki.m4a"], ["mapa-pszczelarza", "15-mapa-pszczelarza.m4a"], ["r13", "16-r13.m4a"], ["epilog", "17-epilog.m4a"]];
 var PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
 var lista=[];PLIKI.forEach(function(p){var s=document.getElementById(p[0]);if(!s)return;var h=s.querySelector('.chh'),n=s.querySelector('.no'),t=s.querySelector('h2');
 var nr=n&&!/orn/.test(n.className)?n.textContent.trim()+'. ':'';lista.push({id:p[0],src:'audio/'+p[1],tyt:nr+t.textContent.trim(),sec:s,h:h})});
